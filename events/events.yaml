@@ -1,0 +1,222 @@
+# yaml-language-server: $schema=../schema/template_events.schema.json
+
+events:
+  # Monday
+  - host: Amarante
+    name: ASL Sign Zone
+    tags:
+      - event:sign_zone
+      - platform:vrchat
+      - language:asl
+    schedule:
+      timezone: America/New_York
+      basis: "2025-03-10"
+      day: Monday
+      hour: 17
+      minute: 0
+
+  - host: Amarante
+    name: ASL Class
+    tags:
+      - event:class
+      - platform:vrchat
+      - language:asl
+    schedule:
+      timezone: America/New_York
+      basis: "2026-08-31"
+      day: Monday
+      hour: 16
+      minute: 0
+
+  # Tuesday
+  - host: XKaijo
+    name: "LSF Class"
+    tags:
+      - event:class
+      - platform:vrchat
+      - audience:beginners
+      - language:lsf
+    schedule:
+      timezone: Europe/Paris
+      basis: "2025-03-11"
+      day: Tuesday
+      hour: 21
+      minute: 30
+
+  - host: Ray_is_Deaf
+    name: ASL Class
+    tags:
+      - event:class
+      - platform:vrchat
+      - vr:pc
+      - language:asl
+    schedule:
+      timezone: America/New_York
+      basis: "2026-03-10"
+      not_before: "2026-03-10"
+      day: Tuesday
+      hour: 17
+      minute: 0
+
+  - host: Ray_is_Deaf
+    name: ASL Class
+    tags:
+      - event:class
+      - platform:vrchat
+      - vr:quest
+      - language:asl
+    schedule:
+      timezone: America/New_York
+      basis: "2026-03-10"
+      not_before: "2026-03-10"
+      day: Tuesday
+      hour: 20
+      minute: 0
+
+  # Wednesday
+  
+
+  # Thursday
+  - host: Fearlesskoolaid
+    name: ASL Sign Zone
+    tags:
+      - event:sign_zone
+      - platform:vrchat
+      - language:asl
+    schedule:
+      timezone: America/Chicago
+      basis: "2025-03-13"
+      day: Thursday
+      hour: 20
+      minute: 0
+
+  # Friday
+  - host: XKaijo
+    name: "LSF Class"
+    tags:
+      - event:class
+      - platform:vrchat
+      - language:lsf
+    schedule:
+      timezone: Europe/Paris
+      basis: "2025-03-14"
+      day: Friday
+      hour: 21
+      minute: 30
+
+  - host: Fearlesskoolaid
+    name: Game Night
+    tags:
+      - event:game_night
+      - platform:vrchat
+    schedule:
+      timezone: America/Chicago
+      basis: "2025-03-14"
+      day: Friday
+      hour: 20
+      minute: 0
+
+  # Saturday
+  - host: AvinouSCAC
+    name: "BSL Class"
+    tags:
+      - event:class
+      - platform:vrchat
+      - language:bsl
+    schedule:
+      timezone: Europe/London
+      basis: "2025-03-15"
+      day: Saturday
+      hour: 22
+      minute: 0
+
+  - host: ZadeTheCheetah
+    name: IRL ASL Class
+    tags:
+      - event:class
+      - platform:discord
+      - language:asl
+    schedule:
+      timezone: America/Chicago
+      basis: "2026-01-10"
+      day: Saturday
+      hour: 19
+      minute: 30
+
+  - host: Crow_Se7en
+    name: ASL Class
+    tags:
+      - event:class
+      - platform:vrchat
+      - language:asl
+    schedule:
+      timezone: America/New_York
+      basis: "2025-03-15"
+      day: Saturday
+      hour: 19
+      minute: 30
+
+  - host: Undeadsee
+    name: ASL Sign Zone
+    tags:
+      - event:sign_zone
+      - platform:vrchat
+      - language:asl
+    schedule:
+      timezone: Australia/Brisbane
+      basis: "2025-03-15"
+      day: Saturday
+      hour: 10
+      minute: 0
+
+  # Sunday
+  - host: XKaijo
+    name: "LSF Game Night"
+    tags:
+      - event:game_night
+      - platform:vrchat
+      - language:lsf
+    schedule:
+      timezone: Europe/Paris
+      basis: "2025-03-09"
+      day: Sunday
+      hour: 21
+      minute: 30
+
+  - host: Ruby Riftwind
+    name: Game Night
+    tags: 
+      - event:game_night
+      - platform:vrchat
+    schedule:
+      timezone: America/New_York
+      basis: "2026-08-23"
+      day: Sunday
+      hour: 15
+      minute: 0
+
+  - host: ラファエルRafael
+    name: "JSL Class"
+    tags:
+      - event:class
+      - platform:vrchat
+      - language:jsl
+    schedule:
+      timezone: Asia/Tokyo
+      basis: "2025-03-09"
+      day: Sunday
+      hour: 9
+      minute: 30
+
+  - host: GOM
+    name: "KSL Class"
+    tags:
+      - event:class
+      - platform:vrchat
+      - language:ksl
+    schedule:
+      timezone: Asia/Seoul
+      basis: "2026-08-23"
+      day: Sunday
+      hour: 22
+      minute: 00

@@ -24,16 +24,14 @@ class EventLaneWebhookInfo(typing.TypedDict):
     header: typing.NotRequired[str]
 
 
-class EventLaneMeta(typing.TypedDict):
+class EventLaneConfig(typing.TypedDict):
+    webhook: EventLaneWebhookInfo
     channels: dict[str, int]
-    default_timezone: str
-    use_all_events: typing.NotRequired[bool]
-    language_info: typing.NotRequired[EventLaneLanguageInfo]
-    webhook: typing.NotRequired[EventLaneWebhookInfo]
+    languages: dict[str, EventLaneLanguageInfo]
 
 
 class EventLaneRawEventSchedule(typing.TypedDict):
-    timezone: typing.NotRequired[str]
+    timezone: str
     basis: str
     day: typing.Literal["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
     hour: int
@@ -103,7 +101,7 @@ class EventLaneEvent:
 @dataclasses.dataclass(frozen=True)
 class EventLane:
     name: str
-    meta: EventLaneMeta
+    meta: EventLaneConfig
     events: list[EventLaneEvent]
     webhook: discord.SyncWebhook | None
     webhook_info: EventLaneWebhookInfo | None

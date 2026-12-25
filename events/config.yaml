@@ -1,0 +1,54 @@
+
+# yaml-language-server: $schema=../../schema/template_config.schema.json
+
+webhook:
+  channel: schedule
+  url: GLOBAL_SCHEDULE_WEBHOOK_URL
+  message_id: GLOBAL_SCHEDULE_MESSAGE_ID
+  header: |
+    # Global Schedule
+
+    This schedule shows a combined view of all the events in the server.
+
+channels:
+  schedule: 771111584574603284
+  events: 610999109910003722
+  introduction: 552838791656636423
+  general: 499435275844321282
+  forum: 1085681642091315230
+
+languages:
+  asl:
+    abbreviation: ASL
+    native_localization: en
+    localized_name:
+      en: American Sign Language
+  bsl:
+    abbreviation: BSL
+    native_localization: en
+    localized_name:
+      en: British Sign Language
+  dgs:
+    abbreviation: DGS
+    native_localization: de
+    localized_name:
+      en: German Sign Language
+      de: Deutsche Gebärdensprache
+  jsl:
+    abbreviation: JSL
+    native_localization: ja
+    localized_name:
+      en: Japanese Sign Language
+      ja: 日本手話
+  ksl:
+    abbreviation: KSL
+    native_localization: ko
+    localized_name:
+      en: Korean Sign Language
+      ko: 한국 수화 언어
+  lsf:
+    abbreviation: LSF
+    native_localization: fr
+    localized_name:
+      en: French Sign Language
+      fr: Langue des signes française

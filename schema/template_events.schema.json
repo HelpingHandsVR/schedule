@@ -84,7 +84,7 @@
                     "description": "Amount of days between events occurring. Defaults to 7 if not provided."
                 }
             },
-            "required": [ "basis", "day", "hour", "minute" ]
+            "required": [ "timezone", "basis", "day", "hour", "minute" ]
         },
         "day": {
             "enum": [
