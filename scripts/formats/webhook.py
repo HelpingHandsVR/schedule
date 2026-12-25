@@ -234,6 +234,7 @@ def send_webhooks(event_lanes: list[EventLane]) -> dict[str, LaneManifest]:
                     
                     if cancelled:
                         name = f"~~{name}~~"
+                        target_timezones = ["-# _This event was cancelled._"]
 
                     description_parts.append(
                         f"{name}\n"
