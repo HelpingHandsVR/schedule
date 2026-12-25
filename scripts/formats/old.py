@@ -34,6 +34,9 @@ def generate_old_format(event_lanes: list[EventLane]) -> dict:
 
             if next_occurrence is None:
                 continue
+            
+            if event.is_cancelled_at(next_occurrence):
+                continue
 
             manifest.append({
                 "id": event.id,

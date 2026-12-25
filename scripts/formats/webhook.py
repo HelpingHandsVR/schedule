@@ -313,14 +313,25 @@ def send_webhooks(event_lanes: list[EventLane]) -> dict[str, LaneManifest]:
                     embeds=[discord.Embed()],
                 ))
 
-        lane_messages[event_lane.name] = {
-            "messages": [{
-                "message_id": message.id,
-                "embeds": [
-                    embed.to_dict()
-                    for embed in embeds
-                ]
-            } for message, embeds in zip(messages, embeds_per_message)],
-        }
+        if messages:
+            lane_messages[event_lane.name] = {
+                "messages": [{
+                    "message_id": message.id,
+                    "embeds": [
+                        embed.to_dict()
+                        for embed in embeds
+                    ]
+                } for message, embeds in zip(messages, embeds_per_message)],
+            }
+        else:
+            lane_messages[event_lane.name] = {
+                "messages": [{
+                    "message_id": None,
+                    "embeds": [
+                        embed.to_dict()
+                        for embed in embeds
+                    ]
+                } for embeds in embeds_per_message],
+            }
 
     return lane_messages

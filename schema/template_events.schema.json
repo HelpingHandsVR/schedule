@@ -46,6 +46,14 @@
                 "schedule": {
                     "$ref": "#/$defs/scheduledef"
                 },
+                "cancellations": {
+                    "type": "array",
+                    "description": "Dates on which the event is cancelled.",
+                    "items": {
+                        "type": "string",
+                        "pattern": "^20[0-9]{2}-[0-9]{2}-[0-9]{2}$"
+                    }
+                },
                 "extra_data": {
                     "type": "object",
                     "properties": {
@@ -100,7 +108,7 @@
                 },
                 "interval": {
                     "type": "number",
-                    "description": "Amount of days between events occurring. Defaults to 7 if not provided."
+                    "description": "Amount of days between events occurring. Defaults to 7 if not provided. An interval of 0 means the event only happens once."
                 }
             },
             "required": [ "timezone", "basis", "day", "hour", "minute" ]

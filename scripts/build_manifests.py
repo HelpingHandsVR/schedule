@@ -113,6 +113,7 @@ def main():
                 basis=basis,
                 timezone=timezone,
                 interval=schedule.get('interval', None) or 7,
+                cancellations=[datetime.datetime.strptime(x, "%Y-%m-%d").date() for x in raw_event["cancellations"]] if raw_event.get("cancellations", None) else [],
                 not_before=datetime.datetime.strptime(schedule["not_before"], "%Y-%m-%d").date() if schedule.get("not_before", None) else None,
                 not_after=datetime.datetime.strptime(schedule["not_after"], "%Y-%m-%d").date() if schedule.get("not_after", None) else None,
                 extra_data=raw_event.get("extra_data", {})

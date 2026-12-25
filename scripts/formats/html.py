@@ -49,6 +49,7 @@ def generate_html(event_lanes: list[EventLane], language: str = "en") -> str:
             manifest.append(({
                 "event_name": event.name,
                 "event_lane": event_lane.name,
+                "cancelled": event.is_cancelled_at(next_occurrence),
                 "line_number": event.defined_line,
                 "presenter": event.host,
                 "root_timezone": event.timezone,

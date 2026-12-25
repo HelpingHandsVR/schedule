@@ -7,6 +7,7 @@ Types, dataclasses, etc.
 import dataclasses
 import datetime
 import typing
+from zoneinfo import ZoneInfo
 
 import discord
 
@@ -50,6 +51,7 @@ class EventLaneRawEvent(typing.TypedDict):
     tags: list[str]
     paused: typing.NotRequired[bool]
     schedule: EventLaneRawEventSchedule
+    cancellations: typing.NotRequired[list[str]]
     extra_data: typing.NotRequired[dict[str, str]]
 
 
@@ -72,6 +74,7 @@ class EventLaneEvent:
     interval: int
     not_before: datetime.date | None
     not_after: datetime.date | None
+    cancellations: list[datetime.date]
     extra_data: dict[str, str]
 
     def get_tag_group(self, tag_group: str) -> str | None:
@@ -85,6 +88,13 @@ class EventLaneEvent:
         # If paused, no next occurrence
         if self.paused:
             return None
+        
+        # If event does not repeat, only return the single instance if it is in the future
+        if self.interval < 1:
+            if self.basis > target:
+                return self.basis
+            else:
+                return None
 
         # Calculate the amount of days that have passed since the basis
         days_since_basis = (target - self.basis).days
@@ -104,10 +114,8 @@ class EventLaneEvent:
         return needle
     
     def is_cancelled_at(self, dt: datetime.datetime) -> bool:
-        for cancellation in self.extra_data.get("cancellations", []):
-            as_datetime = datetime.datetime.fromisoformat(cancellation)
-            
-            if abs((dt - as_datetime).total_seconds()) < 60:
+        for cancellation in self.cancellations:
+            if dt.astimezone(ZoneInfo(self.timezone)).date() == cancellation:
                 return True
             
         return False

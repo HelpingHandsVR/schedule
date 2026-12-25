@@ -94,9 +94,9 @@ def send_rafael(event_lanes: list[EventLane]) -> dict[str, list[RafaelEvent]]:
                 "discordUrl": "https://discord.gg/helpinghands",
                 "isOff": event.is_cancelled_at(next_occurrence),
                 "offDates": [
-                    datetime.datetime.fromisoformat(cancellation).strftime("%Y-%m-%d")
+                    cancellation.strftime("%Y-%m-%d")
                     for cancellation in
-                    event.extra_data.get("cancellations", [])
+                    event.cancellations
                 ]
             }
             

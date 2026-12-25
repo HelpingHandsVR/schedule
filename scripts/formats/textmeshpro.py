@@ -151,6 +151,9 @@ def generate_textmeshpro_special(event_lanes: list[EventLane]) -> str:
 
             if next_occurrence is None:
                 continue
+            
+            if event.is_cancelled_at(next_occurrence):
+                continue
 
             timezones = [
                 f"{WEEKNAMES_SPECIAL[next_occurrence.astimezone(tz).weekday()]} {next_occurrence.astimezone(tz).strftime('%H:%M')} {next_occurrence.astimezone(tz).tzname()}  {alpha}"

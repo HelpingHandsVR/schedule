@@ -3,6 +3,7 @@ import asyncio
 import dataclasses
 import datetime
 import itertools
+import json
 import os
 import pathlib
 import re
@@ -39,6 +40,10 @@ class Event:
     tags: list[tuple[str, str]]
     timezone: str
     scheduled_time: str
+    interval: int
+    not_before: str | None
+    not_after: str | None
+    cancellations: list[str]
     extra_data: dict[str, str]
     
     @property
@@ -57,19 +62,31 @@ class Event:
     def to_yaml(self):
         local_time = self.local_time
         
+        schedule_dto = {
+            'timezone': self.timezone,
+            'basis': local_time.strftime("%Y-%m-%d"),
+            'day': local_time.strftime("%A"),
+            'interval': self.interval,
+            'hour': local_time.hour,
+            'minute': local_time.minute,
+        }
+        
+        if self.not_before:
+            schedule_dto["not_before"] = self.not_before
+            
+        if self.not_after:
+            schedule_dto["not_after"] = self.not_after
+        
         dto = {
             'id': self.id,
             'host': self.host,
             'name': self.name,
             'tags': [f"{a}:{b}" for a, b in self.tags],
-            'schedule': {
-                'timezone': self.timezone,
-                'basis': local_time.strftime("%Y-%m-%d"),
-                'day': local_time.strftime("%A"),
-                'hour': local_time.hour,
-                'minute': local_time.minute
-            }
+            'schedule': schedule_dto
         }
+        
+        if self.cancellations:
+            dto["cancellations"] = self.cancellations
         
         if self.extra_data:
             dto["extra_data"] = self.extra_data
@@ -128,6 +145,8 @@ async def main():
             if tag_group == "tz":
                 timezone = tag
                 
+        real_timezone = ZoneInfo(timezone)
+                
         tags = [
             tag for tag in tags if tag[0] != "tz"
         ]
@@ -137,13 +156,35 @@ async def main():
         if maybe_image:
             extra_data["banner_image"] = f"https://cdn.discordapp.com/guild-events/{raw_event['id']}/{maybe_image}?size=2048"
             
+        cancellations: list[str] = []
+            
         if raw_event.get("guild_scheduled_event_exceptions", []):
             for exception in raw_event["guild_scheduled_event_exceptions"]:
                 if not exception.get("is_canceled", None):
                     continue
-                extra_data["cancellations"] = extra_data.get("cancellations", []) + [
-                    discord.utils.snowflake_time(int(exception["event_exception_id"])).isoformat()
-                ]
+                cancellations.append(
+                    discord.utils.snowflake_time(int(exception["event_exception_id"])).astimezone(real_timezone).strftime("%Y-%m-%d")
+                )
+                
+        interval: int = 0
+        not_before: str | None = None
+        not_after: str | None = None
+        
+        if raw_event.get("recurrence_rule", None):
+            rule = raw_event["recurrence_rule"]
+            
+            if rule.get("start", None):
+                not_before = datetime.datetime.fromisoformat(rule["start"]).astimezone(real_timezone).strftime("%Y-%m-%d")
+                
+            if rule.get("end", None):
+                not_after = datetime.datetime.fromisoformat(rule["end"]).astimezone(real_timezone).strftime("%Y-%m-%d")
+            
+            try:
+                # month handling sucks here but it's probs good enough
+                interval = [365, 31, 7, 1][rule["frequency"]] * rule["interval"]
+            except Exception as exception:
+                # idk sorry lol
+                print(f"Couldn't figure out how to handle this recurrence rule for '{name}' ({raw_event['id']}); {type(exception).__name__}: {exception}:\n{json.dumps(rule)}")
             
         event = Event(
             id="discord:{}".format(raw_event["id"]),
@@ -153,6 +194,10 @@ async def main():
             tags=tags,
             timezone=timezone,
             scheduled_time=raw_event["scheduled_start_time"],
+            interval=interval,
+            not_before=not_before,
+            not_after=not_after,
+            cancellations=cancellations,
             extra_data=extra_data,
         )
         
