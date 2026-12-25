@@ -3,220 +3,274 @@
 events:
   # Monday
   - host: Amarante
-    name: ASL Sign Zone
-    tags:
-      - event:sign_zone
-      - platform:vrchat
-      - language:asl
+    id: discord:1543324209512714401
+    name: ASL Class
     schedule:
+      basis: '2026-12-28'
+      day: Monday
+      hour: 16
+      minute: 30
       timezone: America/New_York
-      basis: "2025-03-10"
+    tags:
+    - event:class
+    - platform:vrchat
+    - language:asl
+
+  - host: Firelad
+    id: discord:1392736529981378720
+    name: ASL Sign Zone
+    schedule:
+      basis: '2026-12-28'
       day: Monday
       hour: 17
       minute: 0
-
-  - host: Amarante
-    name: ASL Class
-    tags:
-      - event:class
-      - platform:vrchat
-      - language:asl
-    schedule:
       timezone: America/New_York
-      basis: "2026-08-31"
-      day: Monday
-      hour: 16
-      minute: 0
+    tags:
+    - event:sign_zone
+    - platform:vrchat
+    - language:asl
+
 
   # Tuesday
-  - host: XKaijo
-    name: "LSF Class"
-    tags:
-      - event:class
-      - platform:vrchat
-      - audience:beginners
-      - language:lsf
+  - host: xKaijo
+    id: discord:1418896911015870555
+    name: Class LSF
     schedule:
-      timezone: Europe/Paris
-      basis: "2025-03-11"
+      basis: '2026-12-29'
       day: Tuesday
       hour: 21
       minute: 30
-
-  - host: Ray_is_Deaf
-    name: ASL Class
+      timezone: Europe/Paris
     tags:
-      - event:class
-      - platform:vrchat
-      - vr:pc
-      - language:asl
+    - event:class
+    - platform:vrchat
+    - language:lsf
+
+  - host: Ray
+    id: discord:1584698975485825315
+    name: ASL Class
     schedule:
-      timezone: America/New_York
-      basis: "2026-03-10"
-      not_before: "2026-03-10"
+      basis: '2026-12-29'
       day: Tuesday
       hour: 17
       minute: 0
-
-  - host: Ray_is_Deaf
-    name: ASL Class
-    tags:
-      - event:class
-      - platform:vrchat
-      - vr:quest
-      - language:asl
-    schedule:
       timezone: America/New_York
-      basis: "2026-03-10"
-      not_before: "2026-03-10"
+    tags:
+    - event:class
+    - platform:vrchat
+    - language:asl
+    - vr:pc
+
+
+  # Wednesday
+  - host: Ray
+    id: discord:1584699468228591799
+    name: ASL Class
+    schedule:
+      basis: '2026-12-29'
       day: Tuesday
       hour: 20
       minute: 0
-
-  # Wednesday
-  
-
-  # Thursday
-  - host: Fearlesskoolaid
-    name: ASL Sign Zone
+      timezone: America/New_York
     tags:
-      - event:sign_zone
-      - platform:vrchat
-      - language:asl
+    - event:class
+    - platform:vrchat
+    - language:asl
+    - vr:quest
+
+
+  # Friday
+  - host: Fearlesskoolaid
+    id: discord:1453809602478080123
+    name: Sign Zone
     schedule:
-      timezone: America/Chicago
-      basis: "2025-03-13"
+      basis: '2026-12-31'
       day: Thursday
       hour: 20
       minute: 0
-
-  # Friday
-  - host: XKaijo
-    name: "LSF Class"
+      timezone: America/Chicago
     tags:
-      - event:class
-      - platform:vrchat
-      - language:lsf
+    - event:sign_zone
+    - platform:vrchat
+    - language:asl
+
+  - host: CommanderKitsun
+    id: discord:1577536979329876098
+    name: Art Hangout
     schedule:
-      timezone: Europe/Paris
-      basis: "2025-03-14"
+      basis: '2026-12-31'
+      day: Thursday
+      hour: 21
+      minute: 0
+      timezone: America/New_York
+    tags:
+    - event:social
+    - platform:vrchat
+
+  - host: xKaijo
+    id: discord:1392736352826691664
+    name: LSF
+    schedule:
+      basis: '2026-12-25'
       day: Friday
       hour: 21
       minute: 30
-
-  - host: Fearlesskoolaid
-    name: Game Night
+      timezone: Europe/Paris
     tags:
-      - event:game_night
-      - platform:vrchat
-    schedule:
-      timezone: America/Chicago
-      basis: "2025-03-14"
-      day: Friday
-      hour: 20
-      minute: 0
-
-  # Saturday
-  - host: AvinouSCAC
-    name: "BSL Class"
-    tags:
-      - event:class
-      - platform:vrchat
-      - language:bsl
-    schedule:
-      timezone: Europe/London
-      basis: "2025-03-15"
-      day: Saturday
-      hour: 22
-      minute: 0
+    - event:class
+    - platform:vrchat
+    - language:lsf
 
   - host: ZadeTheCheetah
-    name: IRL ASL Class
-    tags:
-      - event:class
-      - platform:discord
-      - language:asl
+    id: discord:1543467682748178542
+    name: VR-ASL Class
     schedule:
+      basis: '2026-12-25'
+      day: Friday
+      hour: 16
+      minute: 30
       timezone: America/Chicago
-      basis: "2026-01-10"
-      day: Saturday
-      hour: 19
-      minute: 30
-
-  - host: Crow_Se7en
-    name: ASL Class
     tags:
-      - event:class
-      - platform:vrchat
-      - language:asl
-    schedule:
-      timezone: America/New_York
-      basis: "2025-03-15"
-      day: Saturday
-      hour: 19
-      minute: 30
+    - event:class
+    - platform:vrchat
+    - language:asl
 
+
+  # Saturday
   - host: Undeadsee
+    id: discord:1435037005036781693
     name: ASL Sign Zone
-    tags:
-      - event:sign_zone
-      - platform:vrchat
-      - language:asl
     schedule:
-      timezone: Australia/Brisbane
-      basis: "2025-03-15"
+      basis: '2026-12-26'
       day: Saturday
       hour: 10
       minute: 0
+      timezone: Australia/Brisbane
+    tags:
+    - event:sign_zone
+    - platform:vrchat
+    - language:asl
+
+  - host: Undeadsee
+    id: discord:1581162035159376023
+    name: Field Day
+    schedule:
+      basis: '2027-01-02'
+      day: Saturday
+      hour: 10
+      minute: 0
+      timezone: Australia/Brisbane
+    tags:
+    - event:social
+    - platform:vrchat
+
+  - host: Crow_Se7en
+    id: discord:1577451686618996890
+    name: Winter Photo Shoot
+    schedule:
+      basis: '2026-12-25'
+      day: Friday
+      hour: 20
+      minute: 0
+      timezone: America/New_York
+    tags:
+    - event:special
+    - platform:vrchat
+
+  - host: Fearlesskoolaid
+    id: discord:1453809964874469417
+    name: Game Night
+    schedule:
+      basis: '2026-12-25'
+      day: Friday
+      hour: 20
+      minute: 0
+      timezone: America/Chicago
+    tags:
+    - event:game_night
+    - platform:vrchat
+
+  - host: AvinouSCAC
+    id: discord:1392736373525712966
+    name: BSL
+    schedule:
+      basis: '2026-12-26'
+      day: Saturday
+      hour: 21
+      minute: 0
+      timezone: Europe/London
+    tags:
+    - event:class
+    - platform:vrchat
+    - language:bsl
+
 
   # Sunday
-  - host: XKaijo
-    name: "LSF Game Night"
-    tags:
-      - event:game_night
-      - platform:vrchat
-      - language:lsf
+  - host: Crow_Se7en
+    id: discord:1394428806663766118
+    name: ASL
     schedule:
-      timezone: Europe/Paris
-      basis: "2025-03-09"
-      day: Sunday
-      hour: 21
+      basis: '2026-12-26'
+      day: Saturday
+      hour: 19
       minute: 30
-
-  - host: Ruby Riftwind
-    name: Game Night
-    tags: 
-      - event:game_night
-      - platform:vrchat
-    schedule:
       timezone: America/New_York
-      basis: "2026-08-23"
+    tags:
+    - event:class
+    - platform:vrchat
+    - language:asl
+
+  - host: Crow_Se7en
+    id: discord:1487641683477790811
+    name: Wellness Workshop (GYM SESSION)
+    schedule:
+      basis: '2026-12-27'
+      day: Sunday
+      hour: 14
+      minute: 0
+      timezone: America/New_York
+    tags:
+    - event:fitness
+    - platform:vrchat
+
+  - host: Riftwind
+    id: discord:1540905715105923153
+    name: Game Night
+    schedule:
+      basis: '2026-12-27'
       day: Sunday
       hour: 15
       minute: 0
-
-  - host: ラファエルRafael
-    name: "JSL Class"
+      timezone: America/New_York
     tags:
-      - event:class
-      - platform:vrchat
-      - language:jsl
-    schedule:
-      timezone: Asia/Tokyo
-      basis: "2025-03-09"
-      day: Sunday
-      hour: 9
-      minute: 30
+    - event:game_night
+    - platform:vrchat
 
-  - host: GOM
-    name: "KSL Class"
-    tags:
-      - event:class
-      - platform:vrchat
-      - language:ksl
+  - host: "Thelva\xEBn"
+    id: discord:1584874473180365012
+    name: LSF - Game Night
     schedule:
-      timezone: Asia/Seoul
-      basis: "2026-08-23"
+      basis: '2026-12-27'
       day: Sunday
-      hour: 22
-      minute: 00
+      hour: 21
+      minute: 0
+      timezone: Europe/Paris
+    tags:
+    - event:game_night
+    - platform:vrchat
+    - language:lsf
+
+  - host: Crow_Se7en
+    id: discord:1538667208572543178
+    name: Dance Fitness
+    schedule:
+      basis: '2026-12-27'
+      day: Sunday
+      hour: 18
+      minute: 0
+      timezone: America/New_York
+    tags:
+    - event:fitness
+    - platform:vrchat
+
+
