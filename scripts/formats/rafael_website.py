@@ -94,6 +94,9 @@ def send_rafael(event_lanes: list[EventLane]) -> dict[str, list[RafaelEvent]]:
     if token:
         response = requests.post(
             f"{api_root}/sources/{source_id}/sync",
+            headers={
+              "Authorization": f"Bearer {token}"
+            },
             json={
                 "events": events
             },
