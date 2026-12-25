@@ -44,6 +44,18 @@ class RafaelEvent(typing.TypedDict):
     imageUrl: typing.NotRequired[str]
 
 
+LANGUAGE_MAPPING = {
+    "jsl": "JSL",
+    "asl": "ASL",
+    "bsl": "BSL",
+    "ksl": "KSL",
+    "lsf": "LSF",
+    "dgs": "DGS",
+    "auslan": "Auslan",
+    "is": "IS",
+}
+
+
 def send_rafael(event_lanes: list[EventLane]) -> dict[str, list[RafaelEvent]]:
     events: list[RafaelEvent] = []
     now = datetime.datetime.now(datetime.UTC)
@@ -51,7 +63,7 @@ def send_rafael(event_lanes: list[EventLane]) -> dict[str, list[RafaelEvent]]:
     # Calculate for each event lane, as it changes how we calculate what counts as 'today'
     for event_lane in event_lanes:
         for event in event_lane.events:
-            if not event.get_tag_group("event") in ("class", "sign_zone"):
+            if not event.get_tag_group("language") in LANGUAGE_MAPPING:
                 continue
             
             next_occurrence = event.next_occurrence_after(now)
@@ -63,7 +75,7 @@ def send_rafael(event_lanes: list[EventLane]) -> dict[str, list[RafaelEvent]]:
                 "externalId": event.id,
                 "title": event.name,
                 "organizer": f"Helping Hands ({event.host})",
-                "language": (event.get_tag_group("language") or "asl").upper(),
+                "language": LANGUAGE_MAPPING.get(event.get_tag_group("language") or "asl", "ASL"),
                 "level": ("beginner_ok" if event.get_tag_group("audience") == "beginner" else "all"),
                 "deafOnly": False,
                 "voiceOffOk": True,
