@@ -5,16 +5,11 @@ on:
     branches:
       - main
   schedule:
-    # 5:17am UTC every day
-    # This ends up being ~midnight in the US, ~5/6am in the UK, and ~midday in Asia, so we would not usually expect
-    #  many events to be running at this time, so it is safer to update here.
-    # We choose the weird minute offset of 17 because GitHub Actions experiences a lot of load on the hour and the
-    #  likelihood of the workflow failing to run is reduced if we do it at an off-peak time.
-    - cron: "17 5 * * *"
-    # On Mondays, we also update at 00:17 and 11:17 UTC.
+    # On Mondays, we update at 00:17 and 11:17 UTC.
     # This is because Mondays are when the schedules 'roll over' to the next week. Each event lane 'rolls over' at
     #  5am in its default timezone, so running the jobs at these times allows the event schedule to be properly
     #  updated before any events would realistically happen in any of the given lanes.
+    # Otherwise, the branch push should catch pushes from the Discord sync workflow
     - cron: "17 0,11 * * 1"
   workflow_dispatch: {}
 
@@ -39,27 +34,6 @@ jobs:
         env:
           GLOBAL_SCHEDULE_WEBHOOK_URL: ${{ secrets.GLOBAL_SCHEDULE_WEBHOOK_URL }}
           GLOBAL_SCHEDULE_MESSAGE_ID: ${{ secrets.GLOBAL_SCHEDULE_MESSAGE_ID }}
-
-          MISC_SCHEDULE_WEBHOOK_URL: ${{ secrets.MISC_SCHEDULE_WEBHOOK_URL }}
-          MISC_SCHEDULE_MESSAGE_ID: ${{ secrets.MISC_SCHEDULE_MESSAGE_ID }}
-
-          ASL_SCHEDULE_WEBHOOK_URL: ${{ secrets.ASL_SCHEDULE_WEBHOOK_URL }}
-          ASL_SCHEDULE_MESSAGE_ID: ${{ secrets.ASL_SCHEDULE_MESSAGE_ID }}
-
-          BSL_SCHEDULE_WEBHOOK_URL: ${{ secrets.BSL_SCHEDULE_WEBHOOK_URL }}
-          BSL_SCHEDULE_MESSAGE_ID: ${{ secrets.BSL_SCHEDULE_MESSAGE_ID }}
-
-          DGS_SCHEDULE_WEBHOOK_URL: ${{ secrets.DGS_SCHEDULE_WEBHOOK_URL }}
-          DGS_SCHEDULE_MESSAGE_ID: ${{ secrets.DGS_SCHEDULE_MESSAGE_ID }}
-
-          JSL_SCHEDULE_WEBHOOK_URL: ${{ secrets.JSL_SCHEDULE_WEBHOOK_URL }}
-          JSL_SCHEDULE_MESSAGE_ID: ${{ secrets.JSL_SCHEDULE_MESSAGE_ID }}
-
-          KSL_SCHEDULE_WEBHOOK_URL: ${{ secrets.KSL_SCHEDULE_WEBHOOK_URL }}
-          KSL_SCHEDULE_MESSAGE_ID: ${{ secrets.KSL_SCHEDULE_MESSAGE_ID }}
-
-          LSF_SCHEDULE_WEBHOOK_URL: ${{ secrets.LSF_SCHEDULE_WEBHOOK_URL }}
-          LSF_SCHEDULE_MESSAGE_ID: ${{ secrets.LSF_SCHEDULE_MESSAGE_ID }}
 
         run: |
           python scripts/build_manifests.py

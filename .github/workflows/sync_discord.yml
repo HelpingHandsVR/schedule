@@ -1,0 +1,54 @@
+name: "Sync schedule from Discord"
+
+on:
+  schedule:
+    # 5:17am UTC every day
+    # This ends up being ~midnight in the US, ~5/6am in the UK, and ~midday in Asia, so we would not usually expect
+    #  many events to be running at this time, so it is safer to update here.
+    # We choose the weird minute offset of 17 because GitHub Actions experiences a lot of load on the hour and the
+    #  likelihood of the workflow failing to run is reduced if we do it at an off-peak time.
+    - cron: "17 5 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  sync_events:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+
+      - name: Set up Python 3.14
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+
+      - name: Install requirements
+        run: |
+          pip install -U -r scripts/requirements.txt
+
+      - name: Generate manifests
+        env:
+          INTEGRATION_BOT_TOKEN: ${{ secrets.INTEGRATION_BOT_TOKEN }}
+          INTEGRATION_GUILD_ID: ${{ secrets.INTEGRATION_GUILD_ID }}
+
+        run: |
+          python scripts/sync_events_from_discord.py
+
+      - name: Transfer manifests to deploy branch
+        shell: bash
+        run: |
+          # If the last commit was by GitHub Actions, revert it
+          if [[ "$(git show -s --format='%ae' HEAD)" == *"github-actions"* ]]; then
+            git reset --hard HEAD^;
+          fi
+
+          # Upload any changes to the events file
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add events/events.yaml
+          git commit -m "Synced events from Discord at $(date +%Y-%m-%d_%H-%M)"
+          git push --force
