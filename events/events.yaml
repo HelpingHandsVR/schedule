@@ -94,7 +94,9 @@ events:
     - platform:vrchat
     - language:asl
 
-  - host: CommanderKitsun
+  - extra_data:
+      banner_image: https://cdn.discordapp.com/guild-events/1577536979329876098/b818a965e3b6e270832a75d50752d90b?size=2048
+    host: CommanderKitsun
     id: discord:1577536979329876098
     name: Art Hangout
     schedule:
@@ -121,7 +123,9 @@ events:
     - platform:vrchat
     - language:lsf
 
-  - host: ZadeTheCheetah
+  - extra_data:
+      banner_image: https://cdn.discordapp.com/guild-events/1543467682748178542/2e987f1a6a1b73aa6ac5c7a8ec061d69?size=2048
+    host: ZadeTheCheetah
     id: discord:1543467682748178542
     name: VR-ASL Class
     schedule:
@@ -151,7 +155,9 @@ events:
     - platform:vrchat
     - language:asl
 
-  - host: Undeadsee
+  - extra_data:
+      banner_image: https://cdn.discordapp.com/guild-events/1581162035159376023/e83bf11a18b0313da3baf0e0daeb1c82?size=2048
+    host: Undeadsee
     id: discord:1581162035159376023
     name: Field Day
     schedule:
@@ -164,7 +170,9 @@ events:
     - event:social
     - platform:vrchat
 
-  - host: Crow_Se7en
+  - extra_data:
+      banner_image: https://cdn.discordapp.com/guild-events/1577451686618996890/c61cbf0b8e8db1d32c2a441fc45f41c2?size=2048
+    host: Crow_Se7en
     id: discord:1577451686618996890
     name: Winter Photo Shoot
     schedule:
@@ -177,7 +185,9 @@ events:
     - event:special
     - platform:vrchat
 
-  - host: Fearlesskoolaid
+  - extra_data:
+      banner_image: https://cdn.discordapp.com/guild-events/1453809964874469417/43e5bb212ed79f264bcf13e0b3382948?size=2048
+    host: Fearlesskoolaid
     id: discord:1453809964874469417
     name: Game Night
     schedule:
@@ -220,7 +230,9 @@ events:
     - platform:vrchat
     - language:asl
 
-  - host: Crow_Se7en
+  - extra_data:
+      banner_image: https://cdn.discordapp.com/guild-events/1487641683477790811/d05e2f2c73a38d57f989d2c1af5b8f8e?size=2048
+    host: Crow_Se7en
     id: discord:1487641683477790811
     name: Wellness Workshop (GYM SESSION)
     schedule:
@@ -233,7 +245,9 @@ events:
     - event:fitness
     - platform:vrchat
 
-  - host: Riftwind
+  - extra_data:
+      banner_image: https://cdn.discordapp.com/guild-events/1540905715105923153/0f92cf28b2d16b60a6a75c6df18c39d5?size=2048
+    host: Riftwind
     id: discord:1540905715105923153
     name: Game Night
     schedule:
@@ -246,7 +260,9 @@ events:
     - event:game_night
     - platform:vrchat
 
-  - host: "Thelva\xEBn"
+  - extra_data:
+      banner_image: https://cdn.discordapp.com/guild-events/1584874473180365012/c49f10018c8ed6c68ff8f11934e1b143?size=2048
+    host: "Thelva\xEBn"
     id: discord:1584874473180365012
     name: LSF - Game Night
     schedule:
@@ -260,7 +276,9 @@ events:
     - platform:vrchat
     - language:lsf
 
-  - host: Crow_Se7en
+  - extra_data:
+      banner_image: https://cdn.discordapp.com/guild-events/1538667208572543178/1f121438e46ce5ede6467b82f2a28d77?size=2048
+    host: Crow_Se7en
     id: discord:1538667208572543178
     name: Dance Fitness
     schedule:
