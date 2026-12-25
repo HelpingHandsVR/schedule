@@ -9,7 +9,9 @@ events:
       basis: '2026-12-28'
       day: Monday
       hour: 16
+      interval: 7
       minute: 30
+      not_before: '2026-11-02'
       timezone: America/New_York
     tags:
     - event:class
@@ -23,7 +25,9 @@ events:
       basis: '2026-12-28'
       day: Monday
       hour: 17
+      interval: 7
       minute: 0
+      not_before: '2026-11-02'
       timezone: America/New_York
     tags:
     - event:sign_zone
@@ -39,7 +43,9 @@ events:
       basis: '2026-12-29'
       day: Tuesday
       hour: 21
+      interval: 7
       minute: 30
+      not_before: '2026-11-10'
       timezone: Europe/Paris
     tags:
     - event:class
@@ -53,7 +59,9 @@ events:
       basis: '2026-12-29'
       day: Tuesday
       hour: 17
+      interval: 7
       minute: 0
+      not_before: '2026-12-22'
       timezone: America/New_York
     tags:
     - event:class
@@ -70,7 +78,9 @@ events:
       basis: '2026-12-29'
       day: Tuesday
       hour: 20
+      interval: 7
       minute: 0
+      not_before: '2026-12-22'
       timezone: America/New_York
     tags:
     - event:class
@@ -80,14 +90,13 @@ events:
 
 
   # Friday
-  - extra_data:
-      cancellations:
-      - '2027-06-04T02:00:00+00:00'
-      - '2027-05-07T02:00:00+00:00'
-      - '2027-04-02T02:00:00+00:00'
-      - '2027-03-05T02:00:00+00:00'
-      - '2027-02-05T02:00:00+00:00'
-      - '2027-01-08T02:00:00+00:00'
+  - cancellations:
+    - '2027-06-03'
+    - '2027-05-06'
+    - '2027-04-01'
+    - '2027-03-04'
+    - '2027-02-04'
+    - '2027-01-07'
     host: Fearlesskoolaid
     id: discord:1453809602478080123
     name: Sign Zone
@@ -95,7 +104,9 @@ events:
       basis: '2026-12-31'
       day: Thursday
       hour: 20
+      interval: 7
       minute: 0
+      not_before: '2026-12-17'
       timezone: America/Chicago
     tags:
     - event:sign_zone
@@ -111,7 +122,9 @@ events:
       basis: '2026-12-31'
       day: Thursday
       hour: 21
+      interval: 31
       minute: 0
+      not_before: '2026-12-03'
       timezone: America/New_York
     tags:
     - event:social
@@ -124,17 +137,19 @@ events:
       basis: '2026-12-25'
       day: Friday
       hour: 21
+      interval: 7
       minute: 30
+      not_before: '2026-11-06'
       timezone: Europe/Paris
     tags:
     - event:class
     - platform:vrchat
     - language:lsf
 
-  - extra_data:
+  - cancellations:
+    - '2026-12-25'
+    extra_data:
       banner_image: https://cdn.discordapp.com/guild-events/1543467682748178542/2e987f1a6a1b73aa6ac5c7a8ec061d69?size=2048
-      cancellations:
-      - '2026-12-25T22:30:00+00:00'
     host: ZadeTheCheetah
     id: discord:1543467682748178542
     name: VR-ASL Class
@@ -142,7 +157,9 @@ events:
       basis: '2026-12-25'
       day: Friday
       hour: 16
+      interval: 14
       minute: 30
+      not_before: '2026-10-30'
       timezone: America/Chicago
     tags:
     - event:class
@@ -151,11 +168,10 @@ events:
 
 
   # Saturday
-  - extra_data:
-      cancellations:
-      - '2027-03-06T00:00:00+00:00'
-      - '2027-02-06T00:00:00+00:00'
-      - '2027-01-02T00:00:00+00:00'
+  - cancellations:
+    - '2027-03-06'
+    - '2027-02-06'
+    - '2027-01-02'
     host: Undeadsee
     id: discord:1435037005036781693
     name: ASL Sign Zone
@@ -163,7 +179,9 @@ events:
       basis: '2026-12-26'
       day: Saturday
       hour: 10
+      interval: 7
       minute: 0
+      not_before: '2025-11-08'
       timezone: Australia/Brisbane
     tags:
     - event:sign_zone
@@ -179,7 +197,9 @@ events:
       basis: '2027-01-02'
       day: Saturday
       hour: 10
+      interval: 31
       minute: 0
+      not_before: '2027-01-02'
       timezone: Australia/Brisbane
     tags:
     - event:social
@@ -194,6 +214,7 @@ events:
       basis: '2026-12-25'
       day: Friday
       hour: 20
+      interval: 0
       minute: 0
       timezone: America/New_York
     tags:
@@ -209,7 +230,9 @@ events:
       basis: '2026-12-25'
       day: Friday
       hour: 20
+      interval: 7
       minute: 0
+      not_before: '2026-11-13'
       timezone: America/Chicago
     tags:
     - event:game_night
@@ -222,7 +245,9 @@ events:
       basis: '2026-12-26'
       day: Saturday
       hour: 21
+      interval: 7
       minute: 0
+      not_before: '2026-12-26'
       timezone: Europe/London
     tags:
     - event:class
@@ -238,7 +263,9 @@ events:
       basis: '2026-12-26'
       day: Saturday
       hour: 19
+      interval: 7
       minute: 30
+      not_before: '2026-11-07'
       timezone: America/New_York
     tags:
     - event:class
@@ -254,7 +281,9 @@ events:
       basis: '2026-12-27'
       day: Sunday
       hour: 14
+      interval: 14
       minute: 0
+      not_before: '2026-11-01'
       timezone: America/New_York
     tags:
     - event:fitness
@@ -269,7 +298,9 @@ events:
       basis: '2026-12-27'
       day: Sunday
       hour: 15
+      interval: 7
       minute: 0
+      not_before: '2026-11-01'
       timezone: America/New_York
     tags:
     - event:game_night
@@ -284,7 +315,9 @@ events:
       basis: '2026-12-27'
       day: Sunday
       hour: 21
+      interval: 7
       minute: 0
+      not_before: '2026-12-27'
       timezone: Europe/Paris
     tags:
     - event:game_night
@@ -300,7 +333,9 @@ events:
       basis: '2026-12-27'
       day: Sunday
       hour: 18
+      interval: 14
       minute: 0
+      not_before: '2026-09-06'
       timezone: America/New_York
     tags:
     - event:fitness
