@@ -55,7 +55,7 @@ def generate_old_format(event_lanes: list[EventLane]) -> dict:
 
             manifest.append({
                 "id": event_id,
-                "language": event_lane.meta['language_info']['abbreviation'],
+                "language": event_lane.meta['languages'][event.get_tag_group('language') or 'asl']['abbreviation'],
                 "event_name": event.name,
                 "presenter": event.host,
                 "location": "unknown",

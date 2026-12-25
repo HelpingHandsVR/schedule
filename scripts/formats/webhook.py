@@ -132,7 +132,7 @@ def send_webhooks(event_lanes: list[EventLane]) -> dict[str, LaneManifest]:
     # Calculate for each event lane, as it changes how we calculate what counts as 'today'
     for event_lane in event_lanes:
         # Use New York time at 5am
-        event_lane_zone = ZoneInfo(event_lane.meta["default_timezone"])
+        event_lane_zone = ZoneInfo("America/New_York")
         now = datetime.datetime.now(event_lane_zone)
         last_monday_5am = (now - datetime.timedelta(days=now.weekday())).replace(hour=5, minute=0, second=0, microsecond=0)
 

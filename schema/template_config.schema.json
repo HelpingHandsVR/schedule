@@ -33,6 +33,11 @@
         },
         "languages": {
             "type": "object",
+            "properties": {
+                "__line__": {
+                    "type": "integer"
+                }
+            },
             "additionalProperties": {
                 "type": "object",
                 "properties": {
