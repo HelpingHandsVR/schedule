@@ -5,6 +5,7 @@ on:
     branches:
       - main
     paths:
+      - ".github/workflows/sync_discord.yml"
       - "scripts/sync_events_from_discord.py"
       - "scripts/requirements.txt"
   schedule:

@@ -5,6 +5,7 @@ on:
     branches:
       - main
     paths:
+      - ".github/workflows/build_manifests.yml"
       - "events/events.yaml"
       - "events/config.yaml"
       - "scripts/formats/**"
