@@ -83,7 +83,7 @@ def send_rafael(event_lanes: list[EventLane]) -> dict[str, list[RafaelEvent]]:
                 "voiceOffOk": True,
                 "joinMethod": "Group Invite",
                 "description": event.description or "Join the Discord for more information",
-                "scheduleType": "weekly",
+                "scheduleType": "weekly" if event.interval == 7 else "once",
                 "eventDate": next_occurrence.strftime("%Y-%m-%d"),
                 "weekdays": [
                     (next_occurrence.weekday() + 8) % 7
