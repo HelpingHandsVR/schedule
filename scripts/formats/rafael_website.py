@@ -88,14 +88,19 @@ def send_rafael(event_lanes: list[EventLane]) -> dict[str, list[RafaelEvent]]:
     api_root = os.getenv("RAFAEL_API_ROOT")
     source_id = os.getenv("RAFAEL_SOURCE_ID")
     token = os.getenv("RAFAEL_BEARER_TOKEN")
+    
+    output = {"events": events}
             
     if token:
-        requests.post(
+        response = requests.post(
             f"{api_root}/sources/{source_id}/sync",
             json={
                 "events": events
             },
             timeout=10
         )
+        
+        output["response_code"] = response.status_code
+        output["response"] = response.json()
 
-    return {"events": events}
+    return output
