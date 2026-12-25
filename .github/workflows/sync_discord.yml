@@ -50,5 +50,10 @@ jobs:
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add events/events.yaml
-          git commit -m "Synced events from Discord at $(date +%Y-%m-%d_%H-%M)"
-          git push --force
+          # Only commit if changes available
+          if !git diff --staged --quiet; then
+            git commit -m "Synced events from Discord at $(date +%Y-%m-%d_%H-%M)"
+            git push --force
+          else
+            echo "No changes to commit."
+          fi
