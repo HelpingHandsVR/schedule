@@ -136,7 +136,7 @@ DISPLAY_TIMEZONES_SPECIAL = [(ZoneInfo(iana), alpha) for (iana, alpha) in [
 ]]
 
 EVENT_TEXT_SPECIAL = """
-<size=120%>\uE00B</size> <b>{event_name}</b><pos=70%><b>{human_time}</b></pos>
+<size=120%>\uE00B</size> <b>{event_name}</b><pos=65%><b>{human_time}</b></pos>
 {timezones}
 """.strip()
 
