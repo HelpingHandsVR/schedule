@@ -42,6 +42,8 @@ class RafaelEvent(typing.TypedDict):
     timezone: typing.NotRequired[str]
     discordUrl: typing.NotRequired[str]
     imageUrl: typing.NotRequired[str]
+    isOff: typing.NotRequired[bool]
+    offDates: list[str]
 
 
 LANGUAGE_MAPPING = {
@@ -90,6 +92,12 @@ def send_rafael(event_lanes: list[EventLane]) -> dict[str, list[RafaelEvent]]:
                 "endTime": (next_occurrence + datetime.timedelta(hours=1)).strftime("%H:%M"),
                 "timezone": event.timezone,
                 "discordUrl": "https://discord.gg/helpinghands",
+                "isOff": event.is_cancelled_at(next_occurrence),
+                "offDates": [
+                    datetime.datetime.fromisoformat(cancellation).strftime("%Y-%m-%d")
+                    for cancellation in
+                    event.extra_data.get("cancellations", [])
+                ]
             }
             
             if "banner_image" in event.extra_data:

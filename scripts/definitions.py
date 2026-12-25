@@ -102,6 +102,15 @@ class EventLaneEvent:
             return None
 
         return needle
+    
+    def is_cancelled_at(self, dt: datetime.datetime) -> bool:
+        for cancellation in self.extra_data.get("cancellations", []):
+            as_datetime = datetime.datetime.fromisoformat(cancellation)
+            
+            if abs((dt - as_datetime).total_seconds()) < 60:
+                return True
+            
+        return False
 
 
 @dataclasses.dataclass(frozen=True)

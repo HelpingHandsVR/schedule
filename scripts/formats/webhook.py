@@ -204,6 +204,8 @@ def send_webhooks(event_lanes: list[EventLane]) -> dict[str, LaneManifest]:
                     hour_time = (next_occurrence.hour + (next_occurrence.minute / 60)) % 12
                     emoji = min(CLOCK_EMOJIS, key=lambda pair: abs(pair[0] - hour_time))[1]
                     
+                    cancelled = event.is_cancelled_at(next_occurrence)
+                    
                     link = f"https://github.com/HelpingHandsVR/schedule/blob/main/templates/{event.defined_lane}/events.yaml#L{event.defined_line}"
                     masked_link = f"[\N{BRAILLE PATTERN BLANK}](<{link}>)"
 
@@ -227,9 +229,14 @@ def send_webhooks(event_lanes: list[EventLane]) -> dict[str, LaneManifest]:
                             tags.append(f"{TAG_HEADING_EMOJIS.get(tag_header, DEFAULT_TAG_HEADING_EMOJI)} **{TAG_HEADINGS_EN[tag_header]}**: {TAG_DESCRIPTIONS_EN[tag]}")
 
                     tag_line = "-# " + " \N{KATAKANA MIDDLE DOT} ".join(tags) + "\n" if tags else ""
+                    
+                    name = f"**{event.name}** with {event.host}"
+                    
+                    if cancelled:
+                        name = f"~~{name}~~"
 
                     description_parts.append(
-                        f"**{event.name}** with {event.host}\n"
+                        f"{name}\n"
                         f"{tag_line}"
                         f"\u200b    {emoji} {discord.utils.format_dt(next_occurrence, 'f')} ({discord.utils.format_dt(next_occurrence, 'R')}) {masked_link}\n"
                         + '\n'.join(target_timezones)

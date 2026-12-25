@@ -137,6 +137,14 @@ async def main():
         if maybe_image:
             extra_data["banner_image"] = f"https://cdn.discordapp.com/guild-events/{raw_event['id']}/{maybe_image}?size=2048"
             
+        if raw_event.get("guild_scheduled_event_exceptions", []):
+            for exception in raw_event["guild_scheduled_event_exceptions"]:
+                if not exception.get("is_canceled", None):
+                    continue
+                extra_data["cancellations"] = extra_data.get("cancellations", []) + [
+                    discord.utils.snowflake_time(exception["event_exception_id"]).isoformat()
+                ]
+            
         event = Event(
             id="discord:{}".format(raw_event["id"]),
             host=host,
