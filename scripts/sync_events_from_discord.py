@@ -142,7 +142,7 @@ async def main():
                 if not exception.get("is_canceled", None):
                     continue
                 extra_data["cancellations"] = extra_data.get("cancellations", []) + [
-                    discord.utils.snowflake_time(exception["event_exception_id"]).isoformat()
+                    discord.utils.snowflake_time(int(exception["event_exception_id"])).isoformat()
                 ]
             
         event = Event(
