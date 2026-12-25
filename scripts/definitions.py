@@ -43,11 +43,14 @@ class EventLaneRawEventSchedule(typing.TypedDict):
 
 class EventLaneRawEvent(typing.TypedDict):
     __line__: int
+    id: str
     host: str
     name: str
+    description: typing.NotRequired[str]
     tags: list[str]
     paused: typing.NotRequired[bool]
     schedule: EventLaneRawEventSchedule
+    extra_data: typing.NotRequired[dict[str, str]]
 
 
 class EventLaneRawEvents(typing.TypedDict):
@@ -56,10 +59,12 @@ class EventLaneRawEvents(typing.TypedDict):
 
 @dataclasses.dataclass(frozen=True)
 class EventLaneEvent:
+    id: str
     defined_lane: str
     defined_line: int
     host: str
     name: str
+    description: str | None
     tags: list[str]
     paused: bool
     basis: datetime.datetime
@@ -67,6 +72,7 @@ class EventLaneEvent:
     interval: int
     not_before: datetime.date | None
     not_after: datetime.date | None
+    extra_data: dict[str, str]
 
     def get_tag_group(self, tag_group: str) -> str | None:
         for tag in self.tags:

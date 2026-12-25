@@ -39,6 +39,7 @@ class Event:
     tags: list[tuple[str, str]]
     timezone: str
     scheduled_time: str
+    extra_data: dict[str, str]
     
     @property
     def utc_time(self):
@@ -56,7 +57,7 @@ class Event:
     def to_yaml(self):
         local_time = self.local_time
         
-        return safe_dump({
+        dto = {
             'id': self.id,
             'host': self.host,
             'name': self.name,
@@ -68,7 +69,12 @@ class Event:
                 'hour': local_time.hour,
                 'minute': local_time.minute
             }
-        }, indent=2)
+        }
+        
+        if self.extra_data:
+            dto["extra_data"] = self.extra_data
+        
+        return safe_dump(dto, indent=2)
         
 TITLE_RE = re.compile(r"(.+) (?:with|by) (.+?)(?: \(.+\))?")
 TAG_RE = re.compile(r"\[([a-zA-Z_]+):([a-zA-Z_/]+)\]")
@@ -89,6 +95,7 @@ async def main():
         host = raw_event["creator"]["global_name"]
         name = raw_event["name"]
         timezone = "America/New_York"
+        extra_data: dict[str, str] = {}
         
         title_match = TITLE_RE.fullmatch(name)
         if title_match:
@@ -124,6 +131,11 @@ async def main():
         tags = [
             tag for tag in tags if tag[0] != "tz"
         ]
+        
+        maybe_image = raw_event.get("image", None)
+        
+        if maybe_image:
+            extra_data["banner_image"] = f"https://cdn.discordapp.com/guild-events/{raw_event['id']}/{maybe_image}?size=2048"
             
         event = Event(
             id="discord:{}".format(raw_event["id"]),
@@ -133,6 +145,7 @@ async def main():
             tags=tags,
             timezone=timezone,
             scheduled_time=raw_event["scheduled_start_time"],
+            extra_data=extra_data,
         )
         
         events.append(event)

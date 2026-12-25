@@ -9,11 +9,8 @@ import pathlib
 import typing
 from zoneinfo import ZoneInfo
 
-from jinja2 import Environment, FileSystemLoader
-
 from definitions import EventLane
-
-
+from jinja2 import Environment, FileSystemLoader
 
 THIS_FILE = pathlib.Path(__file__)
 TEMPLATES_DIRECTORY = THIS_FILE.parent.parent / "templates"

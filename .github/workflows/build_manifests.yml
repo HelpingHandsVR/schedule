@@ -4,6 +4,13 @@ on:
   push:
     branches:
       - main
+    paths:
+      - "events/events.yaml"
+      - "events/config.yaml"
+      - "scripts/formats/**"
+      - "scripts/build_manifests.py"
+      - "scripts/definitions.py"
+      - "scripts/requirements.txt"
   schedule:
     # On Mondays, we update at 00:17 and 11:17 UTC.
     # This is because Mondays are when the schedules 'roll over' to the next week. Each event lane 'rolls over' at
@@ -38,6 +45,10 @@ jobs:
         env:
           GLOBAL_SCHEDULE_WEBHOOK_URL: ${{ secrets.GLOBAL_SCHEDULE_WEBHOOK_URL }}
           GLOBAL_SCHEDULE_MESSAGE_ID: ${{ secrets.GLOBAL_SCHEDULE_MESSAGE_ID }}
+
+          RAFAEL_API_ROOT: ${{ secrets.RAFAEL_API_ROOT }}
+          RAFAEL_SOURCE_ID: ${{ secrets.RAFAEL_SOURCE_ID }}
+          RAFAEL_BEARER_TOKEN: ${{ secrets.RAFAEL_BEARER_TOKEN }}
 
         run: |
           python scripts/build_manifests.py

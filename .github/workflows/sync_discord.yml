@@ -1,6 +1,12 @@
 name: "Sync schedule from Discord"
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/sync_events_from_discord.py"
+      - "scripts/requirements.txt"
   schedule:
     # 5:17am UTC every day
     # This ends up being ~midnight in the US, ~5/6am in the UK, and ~midday in Asia, so we would not usually expect
