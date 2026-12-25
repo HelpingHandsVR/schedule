@@ -72,7 +72,7 @@ def send_rafael(event_lanes: list[EventLane]) -> dict[str, list[RafaelEvent]]:
                 "scheduleType": "weekly",
                 "eventDate": next_occurrence.strftime("%Y-%m-%d"),
                 "weekdays": [
-                    (next_occurrence.weekday() + 6) % 7
+                    (next_occurrence.weekday() + 8) % 7
                 ],
                 "startTime": next_occurrence.strftime("%H:%M"),
                 "endTime": (next_occurrence + datetime.timedelta(hours=1)).strftime("%H:%M"),
