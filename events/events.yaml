@@ -80,7 +80,15 @@ events:
 
 
   # Friday
-  - host: Fearlesskoolaid
+  - extra_data:
+      cancellations:
+      - '2027-06-04T02:00:00+00:00'
+      - '2027-05-07T02:00:00+00:00'
+      - '2027-04-02T02:00:00+00:00'
+      - '2027-03-05T02:00:00+00:00'
+      - '2027-02-05T02:00:00+00:00'
+      - '2027-01-08T02:00:00+00:00'
+    host: Fearlesskoolaid
     id: discord:1453809602478080123
     name: Sign Zone
     schedule:
@@ -125,6 +133,8 @@ events:
 
   - extra_data:
       banner_image: https://cdn.discordapp.com/guild-events/1543467682748178542/2e987f1a6a1b73aa6ac5c7a8ec061d69?size=2048
+      cancellations:
+      - '2026-12-25T22:30:00+00:00'
     host: ZadeTheCheetah
     id: discord:1543467682748178542
     name: VR-ASL Class
@@ -141,7 +151,12 @@ events:
 
 
   # Saturday
-  - host: Undeadsee
+  - extra_data:
+      cancellations:
+      - '2027-03-06T00:00:00+00:00'
+      - '2027-02-06T00:00:00+00:00'
+      - '2027-01-02T00:00:00+00:00'
+    host: Undeadsee
     id: discord:1435037005036781693
     name: ASL Sign Zone
     schedule:
