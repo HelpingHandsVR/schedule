@@ -9,8 +9,12 @@ on:
     # This is because Mondays are when the schedules 'roll over' to the next week. Each event lane 'rolls over' at
     #  5am in its default timezone, so running the jobs at these times allows the event schedule to be properly
     #  updated before any events would realistically happen in any of the given lanes.
-    # Otherwise, the branch push should catch pushes from the Discord sync workflow
+    # Otherwise, the workflow_run below should catch pushes from the Discord sync workflow
     - cron: "17 0,11 * * 1"
+  workflow_run:
+    workflows: ["Sync schedule from Discord"]
+    types:
+      - completed
   workflow_dispatch: {}
 
 jobs:
