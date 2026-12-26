@@ -18,7 +18,7 @@ events:
     - platform:vrchat
     - language:asl
 
-  - host: Firelad
+  - host: Amarante
     id: discord:1392736529981378720
     name: ASL Sign Zone
     schedule:
@@ -52,9 +52,9 @@ events:
     - platform:vrchat
     - language:lsf
 
-  - host: Ray
+  - host: Ray_is_Deaf
     id: discord:1584698975485825315
-    name: ASL Class
+    name: ASL Class (PC)
     schedule:
       basis: '2026-12-29'
       day: Tuesday
@@ -71,9 +71,9 @@ events:
 
 
   # Wednesday
-  - host: Ray
+  - host: Ray_is_Deaf
     id: discord:1584699468228591799
-    name: ASL Class
+    name: ASL Class (Quest)
     schedule:
       basis: '2026-12-29'
       day: Tuesday
@@ -134,7 +134,7 @@ events:
     id: discord:1392736352826691664
     name: LSF
     schedule:
-      basis: '2026-12-25'
+      basis: '2027-01-01'
       day: Friday
       hour: 21
       interval: 7
@@ -146,15 +146,13 @@ events:
     - platform:vrchat
     - language:lsf
 
-  - cancellations:
-    - '2026-12-25'
-    extra_data:
+  - extra_data:
       banner_image: https://cdn.discordapp.com/guild-events/1543467682748178542/2e987f1a6a1b73aa6ac5c7a8ec061d69?size=2048
     host: ZadeTheCheetah
     id: discord:1543467682748178542
     name: VR-ASL Class
     schedule:
-      basis: '2026-12-25'
+      basis: '2027-01-08'
       day: Friday
       hour: 16
       interval: 14
@@ -176,7 +174,7 @@ events:
     id: discord:1435037005036781693
     name: ASL Sign Zone
     schedule:
-      basis: '2026-12-26'
+      basis: '2027-01-02'
       day: Saturday
       hour: 10
       interval: 7
@@ -206,28 +204,12 @@ events:
     - platform:vrchat
 
   - extra_data:
-      banner_image: https://cdn.discordapp.com/guild-events/1577451686618996890/c61cbf0b8e8db1d32c2a441fc45f41c2?size=2048
-    host: Crow_Se7en
-    id: discord:1577451686618996890
-    name: Winter Photo Shoot
-    schedule:
-      basis: '2026-12-25'
-      day: Friday
-      hour: 20
-      interval: 0
-      minute: 0
-      timezone: America/New_York
-    tags:
-    - event:special
-    - platform:vrchat
-
-  - extra_data:
       banner_image: https://cdn.discordapp.com/guild-events/1453809964874469417/43e5bb212ed79f264bcf13e0b3382948?size=2048
     host: Fearlesskoolaid
     id: discord:1453809964874469417
     name: Game Night
     schedule:
-      basis: '2026-12-25'
+      basis: '2027-01-01'
       day: Friday
       hour: 20
       interval: 7
@@ -240,7 +222,7 @@ events:
 
   - host: AvinouSCAC
     id: discord:1392736373525712966
-    name: BSL
+    name: BSL Class
     schedule:
       basis: '2026-12-26'
       day: Saturday
@@ -258,7 +240,7 @@ events:
   # Sunday
   - host: Crow_Se7en
     id: discord:1394428806663766118
-    name: ASL
+    name: ASL Class
     schedule:
       basis: '2026-12-26'
       day: Saturday
