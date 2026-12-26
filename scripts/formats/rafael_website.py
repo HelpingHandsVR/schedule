@@ -76,7 +76,7 @@ def send_rafael(event_lanes: list[EventLane]) -> dict[str, list[RafaelEvent]]:
             dto: RafaelEvent = {
                 "externalId": event.id,
                 "title": event.name,
-                "organizer": f"Helping Hands ({event.host})",
+                "organizer": f"{event.host} (Helping Hands)",
                 "language": LANGUAGE_MAPPING.get(event.get_tag_group("language") or "asl", "ASL"),
                 "level": ("beginner_ok" if event.get_tag_group("audience") == "beginner" else "all"),
                 "deafOnly": False,
