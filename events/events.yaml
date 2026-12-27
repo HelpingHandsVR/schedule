@@ -224,7 +224,7 @@ events:
     id: discord:1392736373525712966
     name: BSL Class
     schedule:
-      basis: '2026-12-26'
+      basis: '2027-01-02'
       day: Saturday
       hour: 21
       interval: 7
@@ -242,7 +242,7 @@ events:
     id: discord:1394428806663766118
     name: ASL Class
     schedule:
-      basis: '2026-12-26'
+      basis: '2027-01-02'
       day: Saturday
       hour: 19
       interval: 7
@@ -254,7 +254,9 @@ events:
     - platform:vrchat
     - language:asl
 
-  - extra_data:
+  - cancellations:
+    - '2026-12-27'
+    extra_data:
       banner_image: https://cdn.discordapp.com/guild-events/1487641683477790811/d05e2f2c73a38d57f989d2c1af5b8f8e?size=2048
     host: Crow_Se7en
     id: discord:1487641683477790811
@@ -306,7 +308,9 @@ events:
     - platform:vrchat
     - language:lsf
 
-  - extra_data:
+  - cancellations:
+    - '2026-12-27'
+    extra_data:
       banner_image: https://cdn.discordapp.com/guild-events/1538667208572543178/1f121438e46ce5ede6467b82f2a28d77?size=2048
     host: Crow_Se7en
     id: discord:1538667208572543178
