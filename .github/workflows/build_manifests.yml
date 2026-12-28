@@ -9,6 +9,7 @@ on:
       - "events/events.yaml"
       - "events/config.yaml"
       - "scripts/formats/**"
+      - "scripts/templates/**"
       - "scripts/build_manifests.py"
       - "scripts/definitions.py"
       - "scripts/requirements.txt"
