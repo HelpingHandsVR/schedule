@@ -90,6 +90,20 @@ events:
 
 
   # Friday
+  - extra_data:
+      banner_image: https://cdn.discordapp.com/guild-events/1586908950606123223/2b9ecbe10db182cd27263ebbf16ad375?size=2048
+    host: Crow_Se7en
+    id: discord:1586908950606123223
+    name: NYE 2027 Hangout
+    schedule:
+      basis: '2026-12-31'
+      day: Thursday
+      hour: 19
+      interval: 0
+      minute: 0
+      timezone: America/New_York
+    tags: []
+
   - cancellations:
     - '2027-06-03'
     - '2027-05-06'
@@ -254,15 +268,13 @@ events:
     - platform:vrchat
     - language:asl
 
-  - cancellations:
-    - '2026-12-27'
-    extra_data:
+  - extra_data:
       banner_image: https://cdn.discordapp.com/guild-events/1487641683477790811/d05e2f2c73a38d57f989d2c1af5b8f8e?size=2048
     host: Crow_Se7en
     id: discord:1487641683477790811
     name: Wellness Workshop (GYM SESSION)
     schedule:
-      basis: '2026-12-27'
+      basis: '2027-01-10'
       day: Sunday
       hour: 14
       interval: 14
@@ -279,7 +291,7 @@ events:
     id: discord:1540905715105923153
     name: Game Night
     schedule:
-      basis: '2026-12-27'
+      basis: '2027-01-03'
       day: Sunday
       hour: 15
       interval: 7
@@ -296,7 +308,7 @@ events:
     id: discord:1584874473180365012
     name: LSF - Game Night
     schedule:
-      basis: '2026-12-27'
+      basis: '2027-01-03'
       day: Sunday
       hour: 21
       interval: 7
@@ -308,15 +320,13 @@ events:
     - platform:vrchat
     - language:lsf
 
-  - cancellations:
-    - '2026-12-27'
-    extra_data:
+  - extra_data:
       banner_image: https://cdn.discordapp.com/guild-events/1538667208572543178/1f121438e46ce5ede6467b82f2a28d77?size=2048
     host: Crow_Se7en
     id: discord:1538667208572543178
     name: Dance Fitness
     schedule:
-      basis: '2026-12-27'
+      basis: '2027-01-10'
       day: Sunday
       hour: 18
       interval: 14
