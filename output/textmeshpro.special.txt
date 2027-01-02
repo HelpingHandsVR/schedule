@@ -1,0 +1,111 @@
+<align=center><size=125%>- Helping Hands Schedule -</size></align>
+<align=center><size=125%>- Helping Hands スケジュール -</size></align>
+<align=center><size=60%>Updated/更新時間: 2027-01-02 12:19 UTC</size></align>
+
+<size=120%></size> <b>BSL Class</b><pos=65%><b>1月3日/Jan 2nd</b></pos>
+             13:00 PST   <pos=35%> 22:00 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             15:00 CST   <pos=35%> 05:00 AWST  </pos><pos=70%>AvinouSCAC</pos>
+             16:00 EST   <pos=35%> 06:00 JST  </pos>
+             21:00 GMT   <pos=35%> 07:00 AEST  </pos>
+
+<size=120%></size> <b>ASL Class</b><pos=65%><b>1月3日/Jan 2nd</b></pos>
+             16:30 PST   <pos=35%> 01:30 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             18:30 CST   <pos=35%> 08:30 AWST  </pos><pos=70%>Crow_Se7en</pos>
+             19:30 EST   <pos=35%> 09:30 JST  </pos>
+             00:30 GMT   <pos=35%> 10:30 AEST  </pos>
+
+<size=120%></size> <b>Game Night</b><pos=65%><b>1月4日/Jan 3rd</b></pos>
+             12:00 PST   <pos=35%> 21:00 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             14:00 CST   <pos=35%> 04:00 AWST  </pos><pos=70%>Riftwind</pos>
+             15:00 EST   <pos=35%> 05:00 JST  </pos>
+             20:00 GMT   <pos=35%> 06:00 AEST  </pos>
+
+<size=120%></size> <b>LSF - Game Night</b><pos=65%><b>1月4日/Jan 3rd</b></pos>
+             12:00 PST   <pos=35%> 21:00 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             14:00 CST   <pos=35%> 04:00 AWST  </pos><pos=70%>Thelvaën</pos>
+             15:00 EST   <pos=35%> 05:00 JST  </pos>
+             20:00 GMT   <pos=35%> 06:00 AEST  </pos>
+
+<size=120%></size> <b>ASL Class</b><pos=65%><b>1月5日/Jan 4th</b></pos>
+             13:30 PST   <pos=35%> 22:30 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             15:30 CST   <pos=35%> 05:30 AWST  </pos><pos=70%>Amarante</pos>
+             16:30 EST   <pos=35%> 06:30 JST  </pos>
+             21:30 GMT   <pos=35%> 07:30 AEST  </pos>
+
+<size=120%></size> <b>ASL Sign Zone</b><pos=65%><b>1月5日/Jan 4th</b></pos>
+             14:00 PST   <pos=35%> 23:00 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             16:00 CST   <pos=35%> 06:00 AWST  </pos><pos=70%>Amarante</pos>
+             17:00 EST   <pos=35%> 07:00 JST  </pos>
+             22:00 GMT   <pos=35%> 08:00 AEST  </pos>
+
+<size=120%></size> <b>Class LSF</b><pos=65%><b>1月6日/Jan 5th</b></pos>
+             12:30 PST   <pos=35%> 21:30 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             14:30 CST   <pos=35%> 04:30 AWST  </pos><pos=70%>xKaijo</pos>
+             15:30 EST   <pos=35%> 05:30 JST  </pos>
+             20:30 GMT   <pos=35%> 06:30 AEST  </pos>
+
+<size=120%></size> <b>ASL Class (PC)</b><pos=65%><b>1月6日/Jan 5th</b></pos>
+             14:00 PST   <pos=35%> 23:00 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             16:00 CST   <pos=35%> 06:00 AWST  </pos><pos=70%>Ray_is_Deaf</pos>
+             17:00 EST   <pos=35%> 07:00 JST  </pos>
+             22:00 GMT   <pos=35%> 08:00 AEST  </pos>
+
+<size=120%></size> <b>ASL Class (Quest)</b><pos=65%><b>1月6日/Jan 5th</b></pos>
+             17:00 PST   <pos=35%> 02:00 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             19:00 CST   <pos=35%> 09:00 AWST  </pos><pos=70%>Ray_is_Deaf</pos>
+             20:00 EST   <pos=35%> 10:00 JST  </pos>
+             01:00 GMT   <pos=35%> 11:00 AEST  </pos>
+
+<size=120%></size> <b>NYE 2027 Hangout</b><pos=65%><b>1月8日/Jan 7th</b></pos>
+             16:00 PST   <pos=35%> 01:00 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             18:00 CST   <pos=35%> 08:00 AWST  </pos><pos=70%>Crow_Se7en</pos>
+             19:00 EST   <pos=35%> 09:00 JST  </pos>
+             00:00 GMT   <pos=35%> 10:00 AEST  </pos>
+
+<size=120%></size> <b>LSF</b><pos=65%><b>1月9日/Jan 8th</b></pos>
+             12:30 PST   <pos=35%> 21:30 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             14:30 CST   <pos=35%> 04:30 AWST  </pos><pos=70%>xKaijo</pos>
+             15:30 EST   <pos=35%> 05:30 JST  </pos>
+             20:30 GMT   <pos=35%> 06:30 AEST  </pos>
+
+<size=120%></size> <b>VR-ASL Class</b><pos=65%><b>1月9日/Jan 8th</b></pos>
+             14:30 PST   <pos=35%> 23:30 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             16:30 CST   <pos=35%> 06:30 AWST  </pos><pos=70%>ZadeTheCheetah</pos>
+             17:30 EST   <pos=35%> 07:30 JST  </pos>
+             22:30 GMT   <pos=35%> 08:30 AEST  </pos>
+
+<size=120%></size> <b>ASL Sign Zone</b><pos=65%><b>1月9日/Jan 8th</b></pos>
+             16:00 PST   <pos=35%> 01:00 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             18:00 CST   <pos=35%> 08:00 AWST  </pos><pos=70%>Undeadsee</pos>
+             19:00 EST   <pos=35%> 09:00 JST  </pos>
+             00:00 GMT   <pos=35%> 10:00 AEST  </pos>
+
+<size=120%></size> <b>Game Night</b><pos=65%><b>1月9日/Jan 8th</b></pos>
+             18:00 PST   <pos=35%> 03:00 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             20:00 CST   <pos=35%> 10:00 AWST  </pos><pos=70%>Fearlesskoolaid</pos>
+             21:00 EST   <pos=35%> 11:00 JST  </pos>
+             02:00 GMT   <pos=35%> 12:00 AEST  </pos>
+
+<size=120%></size> <b>Wellness Workshop (GYM SESSION)</b><pos=65%><b>1月11日/Jan 10th</b></pos>
+             11:00 PST   <pos=35%> 20:00 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             13:00 CST   <pos=35%> 03:00 AWST  </pos><pos=70%>Crow_Se7en</pos>
+             14:00 EST   <pos=35%> 04:00 JST  </pos>
+             19:00 GMT   <pos=35%> 05:00 AEST  </pos>
+
+<size=120%></size> <b>Dance Fitness</b><pos=65%><b>1月11日/Jan 10th</b></pos>
+             15:00 PST   <pos=35%> 00:00 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             17:00 CST   <pos=35%> 07:00 AWST  </pos><pos=70%>Crow_Se7en</pos>
+             18:00 EST   <pos=35%> 08:00 JST  </pos>
+             23:00 GMT   <pos=35%> 09:00 AEST  </pos>
+
+<size=120%></size> <b>Art Hangout</b><pos=65%><b>2月1日/Jan 31st</b></pos>
+             18:00 PST   <pos=35%> 03:00 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             20:00 CST   <pos=35%> 10:00 AWST  </pos><pos=70%>CommanderKitsun</pos>
+             21:00 EST   <pos=35%> 11:00 JST  </pos>
+             02:00 GMT   <pos=35%> 12:00 AEST  </pos>
+
+<size=120%></size> <b>Field Day</b><pos=65%><b>2月2日/Feb 1st</b></pos>
+             16:00 PST   <pos=35%> 01:00 CET  </pos><pos=70%><size=50%>担当者/Presenter: </size></pos>
+             18:00 CST   <pos=35%> 08:00 AWST  </pos><pos=70%>Undeadsee</pos>
+             19:00 EST   <pos=35%> 09:00 JST  </pos>
+             00:00 GMT   <pos=35%> 10:00 AEST  </pos>

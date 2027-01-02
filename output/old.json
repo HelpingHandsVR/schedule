@@ -1,0 +1,1226 @@
+[
+  {
+    "id": "discord:1392736373525712966",
+    "language": "BSL",
+    "event_name": "BSL Class",
+    "presenter": "AvinouSCAC",
+    "location": "unknown",
+    "timestamp": "1798923600000",
+    "time_until": "31218445",
+    "root_timezone": "Europe/London",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Saturday 01:00 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Saturday 03:00 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Saturday 04:00 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Saturday 09:00 PM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Saturday 10:00 PM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Sunday 12:00 AM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Sunday 05:00 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Sunday 06:00 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1394428806663766118",
+    "language": "ASL",
+    "event_name": "ASL Class",
+    "presenter": "Crow_Se7en",
+    "location": "unknown",
+    "timestamp": "1798936200000",
+    "time_until": "43818445",
+    "root_timezone": "America/New_York",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Saturday 04:30 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Saturday 06:30 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Saturday 07:30 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Sunday 12:30 AM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Sunday 01:30 AM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Sunday 03:30 AM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Sunday 08:30 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Sunday 09:30 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1540905715105923153",
+    "language": "ASL",
+    "event_name": "Game Night",
+    "presenter": "Riftwind",
+    "location": "unknown",
+    "timestamp": "1799006400000",
+    "time_until": "114018445",
+    "root_timezone": "America/New_York",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Sunday 12:00 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Sunday 02:00 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Sunday 03:00 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Sunday 08:00 PM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Sunday 09:00 PM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Sunday 11:00 PM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Monday 04:00 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Monday 05:00 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1584874473180365012",
+    "language": "LSF",
+    "event_name": "LSF - Game Night",
+    "presenter": "Thelva\u00ebn",
+    "location": "unknown",
+    "timestamp": "1799006400000",
+    "time_until": "114018445",
+    "root_timezone": "Europe/Paris",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Sunday 12:00 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Sunday 02:00 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Sunday 03:00 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Sunday 08:00 PM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Sunday 09:00 PM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Sunday 11:00 PM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Monday 04:00 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Monday 05:00 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1543324209512714401",
+    "language": "ASL",
+    "event_name": "ASL Class",
+    "presenter": "Amarante",
+    "location": "unknown",
+    "timestamp": "1799098200000",
+    "time_until": "205818445",
+    "root_timezone": "America/New_York",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Monday 01:30 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Monday 03:30 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Monday 04:30 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Monday 09:30 PM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Monday 10:30 PM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Tuesday 12:30 AM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Tuesday 05:30 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Tuesday 06:30 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1392736529981378720",
+    "language": "ASL",
+    "event_name": "ASL Sign Zone",
+    "presenter": "Amarante",
+    "location": "unknown",
+    "timestamp": "1799100000000",
+    "time_until": "207618445",
+    "root_timezone": "America/New_York",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Monday 02:00 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Monday 04:00 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Monday 05:00 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Monday 10:00 PM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Monday 11:00 PM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Tuesday 01:00 AM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Tuesday 06:00 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Tuesday 07:00 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1418896911015870555",
+    "language": "LSF",
+    "event_name": "Class LSF",
+    "presenter": "xKaijo",
+    "location": "unknown",
+    "timestamp": "1799181000000",
+    "time_until": "288618445",
+    "root_timezone": "Europe/Paris",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Tuesday 12:30 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Tuesday 02:30 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Tuesday 03:30 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Tuesday 08:30 PM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Tuesday 09:30 PM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Tuesday 11:30 PM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Wednesday 04:30 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Wednesday 05:30 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1584698975485825315",
+    "language": "ASL",
+    "event_name": "ASL Class (PC)",
+    "presenter": "Ray_is_Deaf",
+    "location": "unknown",
+    "timestamp": "1799186400000",
+    "time_until": "294018445",
+    "root_timezone": "America/New_York",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Tuesday 02:00 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Tuesday 04:00 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Tuesday 05:00 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Tuesday 10:00 PM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Tuesday 11:00 PM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Wednesday 01:00 AM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Wednesday 06:00 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Wednesday 07:00 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1584699468228591799",
+    "language": "ASL",
+    "event_name": "ASL Class (Quest)",
+    "presenter": "Ray_is_Deaf",
+    "location": "unknown",
+    "timestamp": "1799197200000",
+    "time_until": "304818445",
+    "root_timezone": "America/New_York",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Tuesday 05:00 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Tuesday 07:00 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Tuesday 08:00 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Wednesday 01:00 AM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Wednesday 02:00 AM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Wednesday 04:00 AM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Wednesday 09:00 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Wednesday 10:00 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1586908950606123223",
+    "language": "ASL",
+    "event_name": "NYE 2027 Hangout",
+    "presenter": "Crow_Se7en",
+    "location": "unknown",
+    "timestamp": "1799366400000",
+    "time_until": "474018445",
+    "root_timezone": "America/New_York",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Thursday 04:00 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Thursday 06:00 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Thursday 07:00 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Friday 12:00 AM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Friday 01:00 AM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Friday 03:00 AM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Friday 08:00 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Friday 09:00 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1392736352826691664",
+    "language": "LSF",
+    "event_name": "LSF",
+    "presenter": "xKaijo",
+    "location": "unknown",
+    "timestamp": "1799440200000",
+    "time_until": "547818445",
+    "root_timezone": "Europe/Paris",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Friday 12:30 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Friday 02:30 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Friday 03:30 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Friday 08:30 PM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Friday 09:30 PM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Friday 11:30 PM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Saturday 04:30 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Saturday 05:30 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1543467682748178542",
+    "language": "ASL",
+    "event_name": "VR-ASL Class",
+    "presenter": "ZadeTheCheetah",
+    "location": "unknown",
+    "timestamp": "1799447400000",
+    "time_until": "555018445",
+    "root_timezone": "America/Chicago",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Friday 02:30 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Friday 04:30 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Friday 05:30 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Friday 10:30 PM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Friday 11:30 PM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Saturday 01:30 AM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Saturday 06:30 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Saturday 07:30 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1435037005036781693",
+    "language": "ASL",
+    "event_name": "ASL Sign Zone",
+    "presenter": "Undeadsee",
+    "location": "unknown",
+    "timestamp": "1799452800000",
+    "time_until": "560418445",
+    "root_timezone": "Australia/Brisbane",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Friday 04:00 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Friday 06:00 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Friday 07:00 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Saturday 12:00 AM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Saturday 01:00 AM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Saturday 03:00 AM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Saturday 08:00 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Saturday 09:00 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1453809964874469417",
+    "language": "ASL",
+    "event_name": "Game Night",
+    "presenter": "Fearlesskoolaid",
+    "location": "unknown",
+    "timestamp": "1799460000000",
+    "time_until": "567618445",
+    "root_timezone": "America/Chicago",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Friday 06:00 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Friday 08:00 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Friday 09:00 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Saturday 02:00 AM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Saturday 03:00 AM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Saturday 05:00 AM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Saturday 10:00 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Saturday 11:00 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1487641683477790811",
+    "language": "ASL",
+    "event_name": "Wellness Workshop (GYM SESSION)",
+    "presenter": "Crow_Se7en",
+    "location": "unknown",
+    "timestamp": "1799607600000",
+    "time_until": "715218445",
+    "root_timezone": "America/New_York",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Sunday 11:00 AM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Sunday 01:00 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Sunday 02:00 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Sunday 07:00 PM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Sunday 08:00 PM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Sunday 10:00 PM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Monday 03:00 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Monday 04:00 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1538667208572543178",
+    "language": "ASL",
+    "event_name": "Dance Fitness",
+    "presenter": "Crow_Se7en",
+    "location": "unknown",
+    "timestamp": "1799622000000",
+    "time_until": "729618445",
+    "root_timezone": "America/New_York",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Sunday 03:00 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Sunday 05:00 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Sunday 06:00 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Sunday 11:00 PM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Monday 12:00 AM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Monday 02:00 AM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Monday 07:00 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Monday 08:00 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1577536979329876098",
+    "language": "ASL",
+    "event_name": "Art Hangout",
+    "presenter": "CommanderKitsun",
+    "location": "unknown",
+    "timestamp": "1801447200000",
+    "time_until": "2554818445",
+    "root_timezone": "America/New_York",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Sunday 06:00 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Sunday 08:00 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Sunday 09:00 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Monday 02:00 AM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Monday 03:00 AM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Monday 05:00 AM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Monday 10:00 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Monday 11:00 AM KST"
+      }
+    ]
+  },
+  {
+    "id": "discord:1581162035159376023",
+    "language": "ASL",
+    "event_name": "Field Day",
+    "presenter": "Undeadsee",
+    "location": "unknown",
+    "timestamp": "1801526400000",
+    "time_until": "2634018445",
+    "root_timezone": "Australia/Brisbane",
+    "timezones": [
+      {
+        "iana": "America/Los_Angeles",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Monday 04:00 PM PST"
+      },
+      {
+        "iana": "America/Chicago",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Monday 06:00 PM CST"
+      },
+      {
+        "iana": "America/New_York",
+        "alpha2": "US",
+        "alpha3": "USA",
+        "territory": "United States",
+        "text": "Monday 07:00 PM EST"
+      },
+      {
+        "iana": "Europe/London",
+        "alpha2": "GB",
+        "alpha3": "GBR",
+        "territory": "United Kingdom",
+        "text": "Tuesday 12:00 AM GMT"
+      },
+      {
+        "iana": "Europe/Paris",
+        "alpha2": "FR",
+        "alpha3": "FRA",
+        "territory": "France",
+        "text": "Tuesday 01:00 AM CET"
+      },
+      {
+        "iana": "Europe/Moscow",
+        "alpha2": "RU",
+        "alpha3": "RUS",
+        "territory": "Russia",
+        "text": "Tuesday 03:00 AM MSK"
+      },
+      {
+        "iana": "Australia/Perth",
+        "alpha2": "AU",
+        "alpha3": "AUS",
+        "territory": "Australia",
+        "text": "Tuesday 08:00 AM AWST"
+      },
+      {
+        "iana": "Asia/Seoul",
+        "alpha2": "KR",
+        "alpha3": "KOR",
+        "territory": "Republic of Korea",
+        "text": "Tuesday 09:00 AM KST"
+      }
+    ]
+  }
+]
